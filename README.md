@@ -10,6 +10,10 @@
 
 > A real estate website to browse houses, apartments and farms for sale or rent in the Atibaia region (São Paulo, Brazil).
 
+🔗 **Live demo:** [dreamhouse-website.vercel.app](https://dreamhouse-website.vercel.app/)
+
+🎓 **School project** for the Systems Development technical course at Etec Prof. Carmine Biagio Tundisi (Atibaia/SP).
+
 ## ✅ Features
 
 - [x] Property search form: buy or rent, property type and location
